@@ -2,7 +2,7 @@
 
 
 import mysql.connector as mysqli
-conn = mysqli.connect(host="localhost",user="root",passwd="1234",database="gym_management",auth_plugin="mysql_native_password")
+conn = mysqli.connect(host="localhost",user="root",passwd="cj326158",database="gym_management",auth_plugin="mysql_native_password")
 if(conn.is_connected()):
     print("SUCCESSFULLY CONNECTED TO MYSQL DATABASE")
 print("*******************************************************")
@@ -403,5 +403,6 @@ while f==1:
 # In[ ]:
 
                                                   
+
 
 
